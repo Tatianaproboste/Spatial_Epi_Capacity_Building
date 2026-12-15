@@ -1,0 +1,29 @@
+# R session and user files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+.Renviron.local
+*.Rout
+*.Rcheck/
+
+# R Markdown and Quarto generated files
+.quarto/
+*_cache/
+*_files/
+
+# Temporary and backup files
+~$*
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# IDE settings
+.vscode/
+
+# Windows and macOS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store

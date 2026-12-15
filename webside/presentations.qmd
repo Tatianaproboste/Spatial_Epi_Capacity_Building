@@ -1,0 +1,35 @@
+---
+title: "Presentations"
+subtitle: "Lecture slides and presenters"
+format:
+  html:
+    toc: true
+---
+
+# Presentations
+
+Slides and lecture notes used across the workshop sessions.
+
+::: {.callout-note}
+## GitHub repository
+
+Find the full project (slides, data and code) on GitHub: [TatianaProboste/Spatial-Epi-Capacity-Building](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building)
+
+:::
+
+## Slides (mapped to programme)
+
+- Presentation 1 — [Slides](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/raw/refs/heads/main/1.%20Presentations/Presentation%201.pptx)
+- Presentation 2 — [Slides](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/raw/refs/heads/main/1.%20Presentations/Presentation%202.pptx)
+- Presentation 3 — [Slides](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/raw/refs/heads/main/1.%20Presentations/Presentation%203.pptx)
+- Presentation 4 — [Slides](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/raw/refs/heads/main/1.%20Presentations/Presentation%204.pptx)
+- Presentation 5 — [Slides](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/raw/refs/heads/main/1.%20Presentations/Presentation%205.pptx)
+- Presentation 6 — [Slides](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/raw/refs/heads/main/1.%20Presentations/Presentation%206.pptx)
+- Presentation 7 — [Slides](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/raw/refs/heads/main/1.%20Presentations/Presentation%207.pptx)
+- Presentation 8 — [Slides](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/raw/refs/heads/main/1.%20Presentations/Presentation%208.pptx)
+
+
+
+
+
+

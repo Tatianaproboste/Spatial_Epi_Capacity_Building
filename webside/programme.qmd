@@ -1,0 +1,86 @@
+---
+title: "Programme"
+subtitle: "Workshop schedule and sessions"
+format:
+  html:
+    toc: true
+---
+
+# Programme of Capacity Building in Geospatial HotSpot Mapping for Priority Infectious Diseases
+
+## Day 1 – Monday 21 September 2026
+Focus: Opening, context setting, initial spatial analysis concepts and geospatial data management in R
+
+Time | Activity
+:-----|:--------
+08:30 – 09:00 | Registration
+09:00 – 09:45 | Opening Session and housekeeping — Speakers: UQ International Development representative; Dr Guru Rajesh Jammy (World Bank); Prof. Ricardo Soares Magalhães (UQ); Queensland Health Representative
+09:45 – 10:30 | Presentation 1: Geospatial epidemiological considerations for priority infectious diseases — Prof. Ricardo Soares Magalhães (UQ)
+10:30 – 11:00 | Tea Break
+11:00 – 11:30 | Presentation 2: Working with epidemiological spatial data — Prof. Ricardo Soares Magalhães (UQ)
+11:30 – 12:30 | Presentation 3: Introduction and set up analyses in R — Dr. Uttara Kennedy (UQ)
+12:30 – 13:30 | Lunch Break
+13:30 – 15:00 | Practical exercise 1: Reading, writing and manipulation of spatial data — Dr. Uttara Kennedy (UQ) & Prof. Ricardo Soares Magalhães (UQ)
+15:00 – 15:30 | Tea Break
+15:30 – 16:45 | Practical exercise 2: Developing and visualising infectious disease maps in R — Dr. Uttara Kennedy (UQ) & Prof. Ricardo Soares Magalhães (UQ)
+16:45 – 17:00 | Day 1 recap and Q&A
+
+## Day 2 – 22 September 2026
+Focus: Key methodological considerations for clustering in geospatial infectious disease data
+
+Time | Activity
+:-----|:--------
+09:00 – 09:15 | Recap of Day 1
+09:15 – 10:00 | Presentation 4: Exploration of infectious disease patterns — Prof. Ricardo Soares Magalhaes (UQ)
+10:00 – 10:30 | Practical session 3: Evaluating global disease clustering for point data — Semivariograms — Dr. Sara Horsman (UQ) & Prof. Ricardo Soares Magalhaes (UQ)
+10:30 – 11:00 | Tea Break
+11:00 – 12:30 | Practical session 4: Local disease clustering for point data — K-function and SatScan — Dr. Sara Horsman (UQ) & Prof. Ricardo Soares Magalhaes (UQ)
+12:30 – 13:30 | Lunch Break
+13:30 – 14:00 | Practical Session 5: Global clustering for area data — Moran’s I — Dr. Sara Horsman (UQ) & Prof. Ricardo Soares Magalhaes (UQ)
+14:00 – 14:30 | Practical Session 6: Local indicators of spatial autocorrelation — Dr. Sara Horsman (UQ) & Prof. Ricardo Soares Magalhaes (UQ)
+14:30 – 15:15 | Tutorial Session 1: Applying clustering methods to participant projects — Breakout groups
+15:15 – 15:45 | Tea Break
+15:45 – 16:00 | Day 2 recap and Q&A
+
+## Day 3 – 23 September 2026
+Focus: Engagement with Queensland Government colleagues
+
+Time | Activity
+:-----|:--------
+09:00 – 09:15 | Recap of Day 2
+10:00 – 11:30 | Meeting with Queensland Health representatives
+12:30 – 14:00 | Lunch Break
+14:00 – 15:30 | Meeting at Queensland Health Coopers Plains Laboratories — Host: A/Prof. Amy Jennison
+15:30 – 16:00 | Afternoon visit to Mt Cootha
+
+## Day 4 – 24 September 2026
+Focus: Geospatial modelling of infectious disease data
+
+Time | Activity
+:-----|:--------
+09:00 – 09:15 | Recap of Day 3
+09:15 – 10:30 | Presentation 5: Methodological considerations for geospatial modelling — Prof. Ricardo Soares Magalhães (UQ)
+10:30 – 11:00 | Tea Break
+11:00 – 12:30 | Tutorial Session 2: Applying geospatial modelling considerations to participant projects — Breakout groups
+12:30 – 13:30 | Lunch Break
+13:30 – 14:45 | Practical exercise 7: Species distribution modelling — Prof. Ricardo Soares Magalhães (UQ)
+14:45 – 15:00 | Tea break
+15:00 – 16:00 | Presentation 6: Modelling movement social networks and its importance for infectious diseases — Dr. Tatiana Proboste (USyd) & Prof. Ricardo Soares Magalhães (UQ)
+16:00 – 16:45 | Practical exercise 8: Modelling social networks of community movement in R — Dr. Tatiana Proboste (USyd) & Prof. Ricardo Soares Magalhães (UQ)
+17:00 – 17:15 | Day 4 recap and Q&A
+
+## Day 5 – 25 September 2026
+Focus: Advanced modelling techniques, forecasting, and closing
+
+Time | Activity
+:-----|:--------
+09:00 – 09:15 | Recap of Day 4
+09:15 – 09:45 | Presentation 7: Introduction to Structural Equation Models — Prof. Ricardo Soares Magalhães (UQ)
+09:45 – 10:30 | Tutorial Session 3: SEM development in R — Prof. Ricardo Soares Magalhães (UQ)
+10:30 – 11:00 | Tea Break
+11:00 – 12:30 | Practical session 9: Visualising and validating SEM output — Dr. Adam Charette Castonguay (UQ)
+12:30 – 13:30 | Lunch Break
+13:30 – 14:00 | Presentation 8: Forecasting geospatial distribution under climate change — Dr. Adam Charette Castonguay (UQ)
+14:00 – 15:00 | Practical Session 10: Projecting future suitability under climate change — Dr. Adam Charette Castonguay (UQ)
+15:00 – 15:30 | Tea Break
+15:30 – 16:00 | Planning next steps, concluding remarks and closing

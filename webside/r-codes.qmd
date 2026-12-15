@@ -1,0 +1,14 @@
+---
+title: "R code"
+format: html
+---
+
+<div class="hero">
+  <h1>R code</h1>
+  <p>Scripts, examples and helper functions used in the practical exercises.</p>
+</div>
+
+See the full workshop schedule on the [Programme](programme.qmd) page.
+
+- [R codes folder](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/tree/main/2.%20Practicals/Data/R%20codes) — Main scripts used across the practical exercises. Open with RStudio or review in a text editor.
+- [Data README](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/blob/main/2.%20Practicals/Data/README.md) — Information about the datasets used in the practicals.
