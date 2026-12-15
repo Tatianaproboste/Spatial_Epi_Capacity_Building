@@ -39,7 +39,7 @@ Materials are published from this repository. If you find an issue, please open 
 
 ## Before you start
 
-- Review the [data README](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/blob/main/2.%20Practicals/Data/README.md).
-- Review the [R code README](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/blob/main/2.%20Practicals/Data/R%20codes/README.md).
+- Review the [data README](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/blob/main/2.%20Practicals/Data/README.md).
+- Review the [R code README](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/blob/main/2.%20Practicals/Data/R%20codes/README.md).
 
 For the session schedule, see the [Programme](pages/programme.html) page.

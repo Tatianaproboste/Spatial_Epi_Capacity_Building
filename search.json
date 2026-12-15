@@ -4,14 +4,21 @@
     "href": "pages/r-codes.html",
     "title": "R code",
     "section": "",
-    "text": "R code\n\n\nScripts, examples and helper functions used in the practical exercises.\n\n\nSee the full workshop schedule on the Programme page.\n\nR codes folder — Main scripts used across the practical exercises. Open with RStudio or review in a text editor.\nData README — Information about the datasets used in the practicals."
+    "text": "Scripts, examples and helper functions used in the practical exercises.\nSee the full workshop schedule on the Programme page."
+  },
+  {
+    "objectID": "pages/r-codes.html#r-scripts",
+    "href": "pages/r-codes.html#r-scripts",
+    "title": "R code",
+    "section": "1 R scripts",
+    "text": "1 R scripts\n\nDay 1: package setup\nDay 1: Practical Exercise 1\nDay 1: Practical Exercise 2\nDay 4: Practical Exercise 7\nDay 4: Practical Exercise 8\nDay 5: Practical Exercise 9\nDay 5: Practical Exercise 10\nR codes folder\nData README"
   },
   {
     "objectID": "pages/presentations.html",
     "href": "pages/presentations.html",
     "title": "Presentations",
     "section": "",
-    "text": "Slides and lecture notes used across the workshop sessions.\n\n\n\n\n\n\nNoteGitHub repository\n\n\n\nFind the full project (slides, data and code) on GitHub: TatianaProboste/Spatial-Epi-Capacity-Building\n\n\n\n\n\nPresentation 1 — Slides\nPresentation 2 — Slides\nPresentation 3 — Slides\nPresentation 4 — Slides\nPresentation 5 — Slides\nPresentation 6 — Slides\nPresentation 7 — Slides\nPresentation 8 — Slides"
+    "text": "Slides and lecture notes used across the workshop sessions.\n\n\n\n\n\n\nNoteGitHub repository\n\n\n\nFind the full project (slides, data and code) on GitHub: TatianaProboste/Spatial_Epi_Capacity_Building\n\n\n\n\n\nPresentation 1 — Slides\nPresentation 2 — Slides\nPresentation 3 — Slides\nPresentation 4 — Slides\nPresentation 5 — Slides\nPresentation 6 — Slides\nPresentation 7 — Slides\nPresentation 8 — Slides"
   },
   {
     "objectID": "pages/presentations.html#slides-mapped-to-programme",

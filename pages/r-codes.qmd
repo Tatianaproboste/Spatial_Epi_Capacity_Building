@@ -10,5 +10,15 @@ format: html
 
 See the full workshop schedule on the [Programme](programme.qmd) page.
 
-- [R codes folder](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/tree/main/2.%20Practicals/Data/R%20codes) — Main scripts used across the practical exercises. Open with RStudio or review in a text editor.
-- [Data README](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/blob/main/2.%20Practicals/Data/README.md) — Information about the datasets used in the practicals.
+## R scripts
+
+- [Day 1: package setup](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/blob/main/2.%20Practicals/Data/R%20codes/Day1/00_Packages.R)
+- [Day 1: Practical Exercise 1](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/blob/main/2.%20Practicals/Data/R%20codes/Day1/Day_1-Practical_Exercise_1.R)
+- [Day 1: Practical Exercise 2](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/blob/main/2.%20Practicals/Data/R%20codes/Day1/Day_1-Practical_Exercise_2.R)
+- [Day 4: Practical Exercise 7](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/blob/main/2.%20Practicals/Data/R%20codes/Day4/Day_4-Practical_Exercise_7.R)
+- [Day 4: Practical Exercise 8](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/blob/main/2.%20Practicals/Data/R%20codes/Day4/Day_4_Practical_Exercise_8.R)
+- [Day 5: Practical Exercise 9](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/blob/main/2.%20Practicals/Data/R%20codes/Day5/Day_5-Practical_Exercise_9.R)
+- [Day 5: Practical Exercise 10](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/blob/main/2.%20Practicals/Data/R%20codes/Day5/Day_5-Practical_Exercise_10.R)
+
+- [R codes folder](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/tree/main/2.%20Practicals/Data/R%20codes)
+- [Data README](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/blob/main/2.%20Practicals/Data/README.md)

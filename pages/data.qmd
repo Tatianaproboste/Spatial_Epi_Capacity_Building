@@ -9,9 +9,9 @@ This page links to the data files included with the workshop. Files live under t
 
 The raw data files (especially raster / shapefile collections) can be large. If you plan to work with them locally, clone or download the repository and open the files from the `2. Practicals/Data` folder. Below are direct links to the primary files:
 
-- [Outbreaks_India_(WAHIS).xlsx](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/raw/refs/heads/main/2.%20Practicals/Data/Outbreaks_India_%28WAHIS%29.xlsx)
-- [wc2.1_5m_bio_1.tif](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/raw/refs/heads/main/2.%20Practicals/Data/wc2.1_5m_bio_1.tif) (bioclimatic raster)
-- [India shapefile (folder)](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/tree/main/2.%20Practicals/Data/India%20shapefile) - full shapefile collection (open with GIS software)
-- [Data README](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/blob/main/2.%20Practicals/Data/README.md)
+- [Outbreaks_India_(WAHIS).xlsx](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/raw/refs/heads/main/2.%20Practicals/Data/Outbreaks_India_%28WAHIS%29.xlsx)
+- [wc2.1_5m_bio_1.tif](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/raw/refs/heads/main/2.%20Practicals/Data/wc2.1_5m_bio_1.tif) (bioclimatic raster)
+- [India shapefile (folder)](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/tree/main/2.%20Practicals/Data/India%20shapefile) - full shapefile collection (open with GIS software)
+- [Data README](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/blob/main/2.%20Practicals/Data/README.md)
 
-If you need help loading these files in R (e.g., using `sf`, `raster`, or `terra`), see the [R code examples](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/tree/main/2.%20Practicals/Data/R%20codes).
+If you need help loading these files in R (e.g., using `sf`, `raster`, or `terra`), see the [R code examples](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/tree/main/2.%20Practicals/Data/R%20codes).

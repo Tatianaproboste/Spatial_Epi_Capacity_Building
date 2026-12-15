@@ -10,16 +10,16 @@ format: html
 
 See the full workshop schedule on the [Programme](programme.qmd) page.
 
-- [Practical Exercise 1](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/raw/refs/heads/main/2.%20Practicals/Practical%20Exercise%201.pptx) — Introductory exercise – getting started with spatial data in R.
-- [Practical Exercise 2](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/raw/refs/heads/main/2.%20Practicals/Practical%20Exercise%20%202.pptx) — Working with shapefiles and projections.
-- [Practical Exercise 3](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/raw/refs/heads/main/2.%20Practicals/Practical%20Exercise%203.pptx) — Raster basics and environmental covariates.
-- [Practical Exercise 4](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/raw/refs/heads/main/2.%20Practicals/Practical%20Exercise%204.pptx) — Spatial analysis and mapping workflows.
-- [Practical Exercise 5](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/raw/refs/heads/main/2.%20Practicals/Practical%20Exercise%205.pptx) — Environmental data and model covariates.
-- [Practical Exercise 6](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/raw/refs/heads/main/2.%20Practicals/Practical%20Exercise%206.pptx) — Advanced raster manipulation and extraction.
-- [Practical Exercise 7](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/raw/refs/heads/main/2.%20Practicals/Practical%20Exercise%207.pptx) — Species distribution modelling and environmental covariates.
-- [Practical Exercise 8 (PDF)](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/raw/refs/heads/main/2.%20Practicals/Practical-8.pdf) — Modelling social networks of community movement in R.
-- [Practical Exercise 9](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/raw/refs/heads/main/2.%20Practicals/Practical%20Exercise%209.pptx) — Structural Equation Models: Visualising and validating SEM output.
-- [Practical Exercise 10](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/raw/refs/heads/main/2.%20Practicals/Practical%20Exercise%2010.pptx) — Projecting future species suitability under climate change.
+- [Practical Exercise 1](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/raw/refs/heads/main/2.%20Practicals/Practical%20Exercise%201.pptx) — Introductory exercise – getting started with spatial data in R.
+- [Practical Exercise 2](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/raw/refs/heads/main/2.%20Practicals/Practical%20Exercise%20%202.pptx) — Working with shapefiles and projections.
+- [Practical Exercise 3](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/raw/refs/heads/main/2.%20Practicals/Practical%20Exercise%203.pptx) — Raster basics and environmental covariates.
+- [Practical Exercise 4](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/raw/refs/heads/main/2.%20Practicals/Practical%20Exercise%204.pptx) — Spatial analysis and mapping workflows.
+- [Practical Exercise 5](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/raw/refs/heads/main/2.%20Practicals/Practical%20Exercise%205.pptx) — Environmental data and model covariates.
+- [Practical Exercise 6](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/raw/refs/heads/main/2.%20Practicals/Practical%20Exercise%206.pptx) — Advanced raster manipulation and extraction.
+- [Practical Exercise 7](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/raw/refs/heads/main/2.%20Practicals/Practical%20Exercise%207.pptx) — Species distribution modelling and environmental covariates.
+- [Practical Exercise 8 (PDF)](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/raw/refs/heads/main/2.%20Practicals/Practical-8.pdf) — Modelling social networks of community movement in R.
+- [Practical Exercise 9](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/raw/refs/heads/main/2.%20Practicals/Practical%20Exercise%209.pptx) — Structural Equation Models: Visualising and validating SEM output.
+- [Practical Exercise 10](https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building/raw/refs/heads/main/2.%20Practicals/Practical%20Exercise%2010.pptx) — Projecting future species suitability under climate change.
 
 <p class="footer-note">Note: large data files (rasters/shapefiles) live in the repository under <code>2. Practicals/Data</code>. If a link doesn't open in your browser, download the repo and open the files locally.</p>
 

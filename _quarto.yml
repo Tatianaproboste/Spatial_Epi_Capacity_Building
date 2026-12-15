@@ -10,7 +10,7 @@ execute:
 
 website:
   title: "Capacity Building in Geospatial HotSpot Mapping for Priority Infectious Diseases"
-  site-url: "https://tatianaproboste.github.io/Spatial-Epi-Capacity-Building/"
+  site-url: "https://tatianaproboste.github.io/Spatial_Epi_Capacity_Building/"
   navbar:
     left:
       - text: Home
@@ -27,7 +27,7 @@ website:
         href: pages/data.qmd
     right:
       - icon: github
-        href: https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building
+        href: https://github.com/Tatianaproboste/Spatial_Epi_Capacity_Building
 
 format:
   html:
