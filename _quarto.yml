@@ -1,0 +1,38 @@
+project:
+  type: website
+  output-dir: .
+  render:
+    - index.qmd
+    - pages/*.qmd
+
+execute:
+  enable: false
+
+website:
+  title: "Capacity Building in Geospatial HotSpot Mapping for Priority Infectious Diseases"
+  site-url: "https://tatianaproboste.github.io/Spatial-Epi-Capacity-Building/"
+  navbar:
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Programme
+        href: pages/programme.qmd
+      - text: Practicals
+        href: pages/practicals.qmd
+      - text: Presentations
+        href: pages/presentations.qmd
+      - text: R code
+        href: pages/r-codes.qmd
+      - text: Data
+        href: pages/data.qmd
+    right:
+      - icon: github
+        href: https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building
+
+format:
+  html:
+    theme: cosmo
+    css: assets/css/style.css
+    toc: true
+    code-fold: true
+    number-sections: true

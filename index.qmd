@@ -1,0 +1,45 @@
+---
+title: "Capacity Building in Geospatial HotSpot Mapping for Priority Infectious Diseases"
+subtitle: "Workshop materials: presentations, practicals, data, and R code"
+format:
+  html:
+    toc: true
+---
+
+# Capacity Building in Geospatial HotSpot Mapping for Priority Infectious Diseases
+
+This site provides access to workshop materials available in this repository.
+
+---
+
+<span class='code'>📆 &ensp;Workshop dates: 21–25 September 2026</span>
+<span class='code'>⏰ &ensp;Schedule: 08:30–17:15 daily; see the detailed programme</span>
+<span class='code'>🏫 &ensp;Venue: Brisbane, Queensland, with a Day 3 visit to Queensland Health laboratories</span>
+
+---
+
+::: {.callout-note}
+## Note
+
+Materials are published from this repository. If you find an issue, please open one in the GitHub project.
+:::
+
+## Workshop goals
+
+- Provide practical, reproducible workflows in R for spatial analysis.
+- Support hands-on use of the supplied practical files and datasets.
+
+## Instructors
+
+- Professor Ricardo Soares Magalhães
+- Dr Tatiana Proboste
+- Dr Uttara Kennedy
+- Dr Sara Horsman
+- Dr Adam Charette Castonguay
+
+## Before you start
+
+- Review the [data README](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/blob/main/2.%20Practicals/Data/README.md).
+- Review the [R code README](https://github.com/Tatianaproboste/Spatial-Epi-Capacity-Building/blob/main/2.%20Practicals/Data/R%20codes/README.md).
+
+For the session schedule, see the [Programme](pages/programme.html) page.

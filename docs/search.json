@@ -1,0 +1,107 @@
+[
+  {
+    "objectID": "pages/r-codes.html",
+    "href": "pages/r-codes.html",
+    "title": "R code",
+    "section": "",
+    "text": "R code\n\n\nScripts, examples and helper functions used in the practical exercises.\n\n\nSee the full workshop schedule on the Programme page.\n\nR codes folder — Main scripts used across the practical exercises. Open with RStudio or review in a text editor.\nData README — Information about the datasets used in the practicals."
+  },
+  {
+    "objectID": "pages/presentations.html",
+    "href": "pages/presentations.html",
+    "title": "Presentations",
+    "section": "",
+    "text": "Slides and lecture notes used across the workshop sessions.\n\n\n\n\n\n\nNoteGitHub repository\n\n\n\nFind the full project (slides, data and code) on GitHub: TatianaProboste/Spatial-Epi-Capacity-Building\n\n\n\n\n\nPresentation 1 — Slides\nPresentation 2 — Slides\nPresentation 3 — Slides\nPresentation 4 — Slides\nPresentation 5 — Slides\nPresentation 6 — Slides\nPresentation 7 — Slides\nPresentation 8 — Slides"
+  },
+  {
+    "objectID": "pages/presentations.html#slides-mapped-to-programme",
+    "href": "pages/presentations.html#slides-mapped-to-programme",
+    "title": "Presentations",
+    "section": "",
+    "text": "Presentation 1 — Slides\nPresentation 2 — Slides\nPresentation 3 — Slides\nPresentation 4 — Slides\nPresentation 5 — Slides\nPresentation 6 — Slides\nPresentation 7 — Slides\nPresentation 8 — Slides"
+  },
+  {
+    "objectID": "pages/index.html",
+    "href": "pages/index.html",
+    "title": "Capacity Building in Geospatial HotSpot Mapping for Priority Infectious Diseases",
+    "section": "",
+    "text": "This site provides access to workshop materials available in this repository.\n\n📆  Workshop dates: 21–25 September 2026 ⏰  Schedule: 08:30–17:15 daily; see the detailed programme 🏫  Venue: Brisbane, Queensland, with a Day 3 visit to Queensland Health laboratories\n\n\n\n\n\n\n\nNoteNote\n\n\n\nMaterials are published from this repository. If you find an issue, please open one in the GitHub project.\n\n\n\n\n\nProvide practical, reproducible workflows in R for spatial analysis.\nSupport hands-on use of the supplied practical files and datasets.\n\n\n\n\n\nProfessor Ricardo Soares Magalhães\nDr Tatiana Proboste\nDr Uttara Kennedy\nDr Sara Horsman\nDr Adam Charette Castonguay\n\n\n\n\n\nReview the data README.\nReview the R code README.\n\nFor the session schedule, see the Programme page."
+  },
+  {
+    "objectID": "pages/index.html#workshop-goals",
+    "href": "pages/index.html#workshop-goals",
+    "title": "Capacity Building in Geospatial HotSpot Mapping for Priority Infectious Diseases",
+    "section": "",
+    "text": "Provide practical, reproducible workflows in R for spatial analysis.\nSupport hands-on use of the supplied practical files and datasets."
+  },
+  {
+    "objectID": "pages/index.html#instructors",
+    "href": "pages/index.html#instructors",
+    "title": "Capacity Building in Geospatial HotSpot Mapping for Priority Infectious Diseases",
+    "section": "",
+    "text": "Professor Ricardo Soares Magalhães\nDr Tatiana Proboste\nDr Uttara Kennedy\nDr Sara Horsman\nDr Adam Charette Castonguay"
+  },
+  {
+    "objectID": "pages/index.html#before-you-start",
+    "href": "pages/index.html#before-you-start",
+    "title": "Capacity Building in Geospatial HotSpot Mapping for Priority Infectious Diseases",
+    "section": "",
+    "text": "Review the data README.\nReview the R code README.\n\nFor the session schedule, see the Programme page."
+  },
+  {
+    "objectID": "pages/data.html",
+    "href": "pages/data.html",
+    "title": "Data",
+    "section": "",
+    "text": "1 Data\nThis page links to the data files included with the workshop. Files live under the Data folder (inside 2. Practicals in this repository).\nThe raw data files (especially raster / shapefile collections) can be large. If you plan to work with them locally, clone or download the repository and open the files from the 2. Practicals/Data folder. Below are direct links to the primary files:\n\nOutbreaks_India_(WAHIS).xlsx\nwc2.1_5m_bio_1.tif (bioclimatic raster)\nIndia shapefile (folder) - full shapefile collection (open with GIS software)\nData README\n\nIf you need help loading these files in R (e.g., using sf, raster, or terra), see the R code examples."
+  },
+  {
+    "objectID": "pages/practicals.html",
+    "href": "pages/practicals.html",
+    "title": "Practicals",
+    "section": "",
+    "text": "Practicals\n\n\nDownload the exercise slides and supporting files for hands-on sessions.\n\n\nSee the full workshop schedule on the Programme page.\n\nPractical Exercise 1 — Introductory exercise – getting started with spatial data in R.\nPractical Exercise 2 — Working with shapefiles and projections.\nPractical Exercise 3 — Raster basics and environmental covariates.\nPractical Exercise 4 — Spatial analysis and mapping workflows.\nPractical Exercise 5 — Environmental data and model covariates.\nPractical Exercise 6 — Advanced raster manipulation and extraction.\nPractical Exercise 7 — Species distribution modelling and environmental covariates.\nPractical Exercise 8 (PDF) — Modelling social networks of community movement in R.\nPractical Exercise 9 — Structural Equation Models: Visualising and validating SEM output.\nPractical Exercise 10 — Projecting future species suitability under climate change.\n\n\nNote: large data files (rasters/shapefiles) live in the repository under 2. Practicals/Data. If a link doesn’t open in your browser, download the repo and open the files locally."
+  },
+  {
+    "objectID": "pages/programme.html",
+    "href": "pages/programme.html",
+    "title": "Programme",
+    "section": "",
+    "text": "Focus: Opening, context setting, initial spatial analysis concepts and geospatial data management in R\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n08:30 – 09:00\nRegistration\n\n\n09:00 – 09:45\nOpening Session and housekeeping — Speakers: UQ International Development representative; Dr Guru Rajesh Jammy (World Bank); Prof. Ricardo Soares Magalhães (UQ); Queensland Health Representative\n\n\n09:45 – 10:30\nPresentation 1: Geospatial epidemiological considerations for priority infectious diseases — Prof. Ricardo Soares Magalhães (UQ)\n\n\n10:30 – 11:00\nTea Break\n\n\n11:00 – 11:30\nPresentation 2: Working with epidemiological spatial data — Prof. Ricardo Soares Magalhães (UQ)\n\n\n11:30 – 12:30\nPresentation 3: Introduction and set up analyses in R — Dr. Uttara Kennedy (UQ)\n\n\n12:30 – 13:30\nLunch Break\n\n\n13:30 – 15:00\nPractical exercise 1: Reading, writing and manipulation of spatial data — Dr. Uttara Kennedy (UQ) & Prof. Ricardo Soares Magalhães (UQ)\n\n\n15:00 – 15:30\nTea Break\n\n\n15:30 – 16:45\nPractical exercise 2: Developing and visualising infectious disease maps in R — Dr. Uttara Kennedy (UQ) & Prof. Ricardo Soares Magalhães (UQ)\n\n\n16:45 – 17:00\nDay 1 recap and Q&A\n\n\n\n\n\n\nFocus: Key methodological considerations for clustering in geospatial infectious disease data\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n09:00 – 09:15\nRecap of Day 1\n\n\n09:15 – 10:00\nPresentation 4: Exploration of infectious disease patterns — Prof. Ricardo Soares Magalhaes (UQ)\n\n\n10:00 – 10:30\nPractical session 3: Evaluating global disease clustering for point data — Semivariograms — Dr. Sara Horsman (UQ) & Prof. Ricardo Soares Magalhaes (UQ)\n\n\n10:30 – 11:00\nTea Break\n\n\n11:00 – 12:30\nPractical session 4: Local disease clustering for point data — K-function and SatScan — Dr. Sara Horsman (UQ) & Prof. Ricardo Soares Magalhaes (UQ)\n\n\n12:30 – 13:30\nLunch Break\n\n\n13:30 – 14:00\nPractical Session 5: Global clustering for area data — Moran’s I — Dr. Sara Horsman (UQ) & Prof. Ricardo Soares Magalhaes (UQ)\n\n\n14:00 – 14:30\nPractical Session 6: Local indicators of spatial autocorrelation — Dr. Sara Horsman (UQ) & Prof. Ricardo Soares Magalhaes (UQ)\n\n\n14:30 – 15:15\nTutorial Session 1: Applying clustering methods to participant projects — Breakout groups\n\n\n15:15 – 15:45\nTea Break\n\n\n15:45 – 16:00\nDay 2 recap and Q&A\n\n\n\n\n\n\nFocus: Engagement with Queensland Government colleagues\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n09:00 – 09:15\nRecap of Day 2\n\n\n10:00 – 11:30\nMeeting with Queensland Health representatives\n\n\n12:30 – 14:00\nLunch Break\n\n\n14:00 – 15:30\nMeeting at Queensland Health Coopers Plains Laboratories — Host: A/Prof. Amy Jennison\n\n\n15:30 – 16:00\nAfternoon visit to Mt Cootha\n\n\n\n\n\n\nFocus: Geospatial modelling of infectious disease data\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n09:00 – 09:15\nRecap of Day 3\n\n\n09:15 – 10:30\nPresentation 5: Methodological considerations for geospatial modelling — Prof. Ricardo Soares Magalhães (UQ)\n\n\n10:30 – 11:00\nTea Break\n\n\n11:00 – 12:30\nTutorial Session 2: Applying geospatial modelling considerations to participant projects — Breakout groups\n\n\n12:30 – 13:30\nLunch Break\n\n\n13:30 – 14:45\nPractical exercise 7: Species distribution modelling — Prof. Ricardo Soares Magalhães (UQ)\n\n\n14:45 – 15:00\nTea break\n\n\n15:00 – 16:00\nPresentation 6: Modelling movement social networks and its importance for infectious diseases — Dr. Tatiana Proboste (USyd) & Prof. Ricardo Soares Magalhães (UQ)\n\n\n16:00 – 16:45\nPractical exercise 8: Modelling social networks of community movement in R — Dr. Tatiana Proboste (USyd) & Prof. Ricardo Soares Magalhães (UQ)\n\n\n17:00 – 17:15\nDay 4 recap and Q&A\n\n\n\n\n\n\nFocus: Advanced modelling techniques, forecasting, and closing\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n09:00 – 09:15\nRecap of Day 4\n\n\n09:15 – 09:45\nPresentation 7: Introduction to Structural Equation Models — Prof. Ricardo Soares Magalhães (UQ)\n\n\n09:45 – 10:30\nTutorial Session 3: SEM development in R — Prof. Ricardo Soares Magalhães (UQ)\n\n\n10:30 – 11:00\nTea Break\n\n\n11:00 – 12:30\nPractical session 9: Visualising and validating SEM output — Dr. Adam Charette Castonguay (UQ)\n\n\n12:30 – 13:30\nLunch Break\n\n\n13:30 – 14:00\nPresentation 8: Forecasting geospatial distribution under climate change — Dr. Adam Charette Castonguay (UQ)\n\n\n14:00 – 15:00\nPractical Session 10: Projecting future suitability under climate change — Dr. Adam Charette Castonguay (UQ)\n\n\n15:00 – 15:30\nTea Break\n\n\n15:30 – 16:00\nPlanning next steps, concluding remarks and closing"
+  },
+  {
+    "objectID": "pages/programme.html#day-1-monday-21-september-2026",
+    "href": "pages/programme.html#day-1-monday-21-september-2026",
+    "title": "Programme",
+    "section": "",
+    "text": "Focus: Opening, context setting, initial spatial analysis concepts and geospatial data management in R\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n08:30 – 09:00\nRegistration\n\n\n09:00 – 09:45\nOpening Session and housekeeping — Speakers: UQ International Development representative; Dr Guru Rajesh Jammy (World Bank); Prof. Ricardo Soares Magalhães (UQ); Queensland Health Representative\n\n\n09:45 – 10:30\nPresentation 1: Geospatial epidemiological considerations for priority infectious diseases — Prof. Ricardo Soares Magalhães (UQ)\n\n\n10:30 – 11:00\nTea Break\n\n\n11:00 – 11:30\nPresentation 2: Working with epidemiological spatial data — Prof. Ricardo Soares Magalhães (UQ)\n\n\n11:30 – 12:30\nPresentation 3: Introduction and set up analyses in R — Dr. Uttara Kennedy (UQ)\n\n\n12:30 – 13:30\nLunch Break\n\n\n13:30 – 15:00\nPractical exercise 1: Reading, writing and manipulation of spatial data — Dr. Uttara Kennedy (UQ) & Prof. Ricardo Soares Magalhães (UQ)\n\n\n15:00 – 15:30\nTea Break\n\n\n15:30 – 16:45\nPractical exercise 2: Developing and visualising infectious disease maps in R — Dr. Uttara Kennedy (UQ) & Prof. Ricardo Soares Magalhães (UQ)\n\n\n16:45 – 17:00\nDay 1 recap and Q&A"
+  },
+  {
+    "objectID": "pages/programme.html#day-2-22-september-2026",
+    "href": "pages/programme.html#day-2-22-september-2026",
+    "title": "Programme",
+    "section": "",
+    "text": "Focus: Key methodological considerations for clustering in geospatial infectious disease data\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n09:00 – 09:15\nRecap of Day 1\n\n\n09:15 – 10:00\nPresentation 4: Exploration of infectious disease patterns — Prof. Ricardo Soares Magalhaes (UQ)\n\n\n10:00 – 10:30\nPractical session 3: Evaluating global disease clustering for point data — Semivariograms — Dr. Sara Horsman (UQ) & Prof. Ricardo Soares Magalhaes (UQ)\n\n\n10:30 – 11:00\nTea Break\n\n\n11:00 – 12:30\nPractical session 4: Local disease clustering for point data — K-function and SatScan — Dr. Sara Horsman (UQ) & Prof. Ricardo Soares Magalhaes (UQ)\n\n\n12:30 – 13:30\nLunch Break\n\n\n13:30 – 14:00\nPractical Session 5: Global clustering for area data — Moran’s I — Dr. Sara Horsman (UQ) & Prof. Ricardo Soares Magalhaes (UQ)\n\n\n14:00 – 14:30\nPractical Session 6: Local indicators of spatial autocorrelation — Dr. Sara Horsman (UQ) & Prof. Ricardo Soares Magalhaes (UQ)\n\n\n14:30 – 15:15\nTutorial Session 1: Applying clustering methods to participant projects — Breakout groups\n\n\n15:15 – 15:45\nTea Break\n\n\n15:45 – 16:00\nDay 2 recap and Q&A"
+  },
+  {
+    "objectID": "pages/programme.html#day-3-23-september-2026",
+    "href": "pages/programme.html#day-3-23-september-2026",
+    "title": "Programme",
+    "section": "",
+    "text": "Focus: Engagement with Queensland Government colleagues\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n09:00 – 09:15\nRecap of Day 2\n\n\n10:00 – 11:30\nMeeting with Queensland Health representatives\n\n\n12:30 – 14:00\nLunch Break\n\n\n14:00 – 15:30\nMeeting at Queensland Health Coopers Plains Laboratories — Host: A/Prof. Amy Jennison\n\n\n15:30 – 16:00\nAfternoon visit to Mt Cootha"
+  },
+  {
+    "objectID": "pages/programme.html#day-4-24-september-2026",
+    "href": "pages/programme.html#day-4-24-september-2026",
+    "title": "Programme",
+    "section": "",
+    "text": "Focus: Geospatial modelling of infectious disease data\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n09:00 – 09:15\nRecap of Day 3\n\n\n09:15 – 10:30\nPresentation 5: Methodological considerations for geospatial modelling — Prof. Ricardo Soares Magalhães (UQ)\n\n\n10:30 – 11:00\nTea Break\n\n\n11:00 – 12:30\nTutorial Session 2: Applying geospatial modelling considerations to participant projects — Breakout groups\n\n\n12:30 – 13:30\nLunch Break\n\n\n13:30 – 14:45\nPractical exercise 7: Species distribution modelling — Prof. Ricardo Soares Magalhães (UQ)\n\n\n14:45 – 15:00\nTea break\n\n\n15:00 – 16:00\nPresentation 6: Modelling movement social networks and its importance for infectious diseases — Dr. Tatiana Proboste (USyd) & Prof. Ricardo Soares Magalhães (UQ)\n\n\n16:00 – 16:45\nPractical exercise 8: Modelling social networks of community movement in R — Dr. Tatiana Proboste (USyd) & Prof. Ricardo Soares Magalhães (UQ)\n\n\n17:00 – 17:15\nDay 4 recap and Q&A"
+  },
+  {
+    "objectID": "pages/programme.html#day-5-25-september-2026",
+    "href": "pages/programme.html#day-5-25-september-2026",
+    "title": "Programme",
+    "section": "",
+    "text": "Focus: Advanced modelling techniques, forecasting, and closing\n\n\n\n\n\n\n\nTime\nActivity\n\n\n\n\n09:00 – 09:15\nRecap of Day 4\n\n\n09:15 – 09:45\nPresentation 7: Introduction to Structural Equation Models — Prof. Ricardo Soares Magalhães (UQ)\n\n\n09:45 – 10:30\nTutorial Session 3: SEM development in R — Prof. Ricardo Soares Magalhães (UQ)\n\n\n10:30 – 11:00\nTea Break\n\n\n11:00 – 12:30\nPractical session 9: Visualising and validating SEM output — Dr. Adam Charette Castonguay (UQ)\n\n\n12:30 – 13:30\nLunch Break\n\n\n13:30 – 14:00\nPresentation 8: Forecasting geospatial distribution under climate change — Dr. Adam Charette Castonguay (UQ)\n\n\n14:00 – 15:00\nPractical Session 10: Projecting future suitability under climate change — Dr. Adam Charette Castonguay (UQ)\n\n\n15:00 – 15:30\nTea Break\n\n\n15:30 – 16:00\nPlanning next steps, concluding remarks and closing"
+  }
+]
